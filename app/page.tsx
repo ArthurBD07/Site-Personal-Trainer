@@ -23,10 +23,10 @@ export default function PersonalTrainerPage() {
       testimonial: "Com a orientação do Gabriel, meu corpo está mais forte, as dores foram embora e agora tenho mais disposição para aproveitar cada momento.",
     },
     {
-      name: "Júlia Couto",
-      after: "/ju.jpg",
-      result: "Corpo definido, resultado de foco e dedicação",
-      testimonial: "Com o treino do Gabriel, não só meu corpo ficou mais definido, como também minha performance na academia melhorou demais. Me sinto mais forte e com mais energia!",
+      name: "Meire",
+      after: "/ultimafoto.jpg",
+      result: "Mais saúde, menos dores e muito mais ânimo",
+      testimonial: "Depois que comecei a treinar com o Gabriel, sinto meu corpo mais saudável e resistente. As dores diminuíram e tenho muito mais ânimo no dia a dia.",
     },
   ]
 
@@ -324,7 +324,20 @@ export default function PersonalTrainerPage() {
           </div>
 
           <div className="pt-6 border-t border-border">
-            <p className="text-sm text-muted-foreground">© 2025 Gabriel Oliver. Todos os direitos reservados.</p>
+            <p className="text-sm text-muted-foreground">
+              © 2025 Gabriel Oliver. Todos os direitos reservados. <br></br>
+              Faça seu site também com 10% de desconto se você veio pelo Gabriel,
+              pesquise no instagram por{" "}
+              <a
+                href="https://instagram.com/nuness.dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-500 hover:underline"
+              >
+                @nuness.dev
+              </a>
+            </p>
+
           </div>
         </div>
       </footer>
